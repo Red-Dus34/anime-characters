@@ -41,6 +41,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-30T21:45:50.914Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/kafka.jpg": {
+      "filename": "kafka.jpg",
+      "repoPath": "characters/member-06/kafka.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/kafka.jpg",
+      "folder": "member-06",
+      "tgId": "1207101203",
+      "tgUsername": "Say_gex_f",
+      "tgName": "Betsy",
+      "ghLogin": "Red-Dus34",
+      "credit": "@Say_gex_f · ID 1207101203",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-30T21:49:56.305Z"
     }
   },
   "byFile": {
@@ -85,6 +99,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-30T21:45:50.914Z"
+    },
+    "kafka.jpg": {
+      "filename": "kafka.jpg",
+      "repoPath": "characters/member-06/kafka.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/kafka.jpg",
+      "folder": "member-06",
+      "tgId": "1207101203",
+      "tgUsername": "Say_gex_f",
+      "tgName": "Betsy",
+      "ghLogin": "Red-Dus34",
+      "credit": "@Say_gex_f · ID 1207101203",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-30T21:49:56.305Z"
     }
   },
   "byCardId": {
@@ -104,6 +132,20 @@
     }
   },
   "log": [
+    {
+      "filename": "kafka.jpg",
+      "repoPath": "characters/member-06/kafka.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/kafka.jpg",
+      "folder": "member-06",
+      "tgId": "1207101203",
+      "tgUsername": "Say_gex_f",
+      "tgName": "Betsy",
+      "ghLogin": "Red-Dus34",
+      "credit": "@Say_gex_f · ID 1207101203",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-30T21:49:56.305Z"
+    },
     {
       "filename": "arlecchino.jpg",
       "repoPath": "characters/member-06/arlecchino.jpg",
