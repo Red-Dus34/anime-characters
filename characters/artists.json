@@ -83,6 +83,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T07:26:10.981Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/temari-01.jpg": {
+      "filename": "temari-01.jpg",
+      "repoPath": "characters/member-04/temari-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/temari-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:28:45.308Z"
     }
   },
   "byFile": {
@@ -169,6 +183,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T07:26:10.981Z"
+    },
+    "temari-01.jpg": {
+      "filename": "temari-01.jpg",
+      "repoPath": "characters/member-04/temari-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/temari-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:28:45.308Z"
     }
   },
   "byCardId": {
@@ -188,6 +216,20 @@
     }
   },
   "log": [
+    {
+      "filename": "temari-01.jpg",
+      "repoPath": "characters/member-04/temari-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/temari-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:28:45.308Z"
+    },
     {
       "filename": "konan-01.jpg",
       "repoPath": "characters/member-04/konan-01.jpg",
