@@ -97,6 +97,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T07:28:45.308Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/shoko-ierie-01.jpg": {
+      "filename": "shoko-ierie-01.jpg",
+      "repoPath": "characters/member-04/shoko-ierie-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/shoko-ierie-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:30:06.269Z"
     }
   },
   "byFile": {
@@ -197,6 +211,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T07:28:45.308Z"
+    },
+    "shoko-ierie-01.jpg": {
+      "filename": "shoko-ierie-01.jpg",
+      "repoPath": "characters/member-04/shoko-ierie-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/shoko-ierie-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:30:06.269Z"
     }
   },
   "byCardId": {
@@ -216,6 +244,20 @@
     }
   },
   "log": [
+    {
+      "filename": "shoko-ierie-01.jpg",
+      "repoPath": "characters/member-04/shoko-ierie-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/shoko-ierie-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:30:06.269Z"
+    },
     {
       "filename": "temari-01.jpg",
       "repoPath": "characters/member-04/temari-01.jpg",
