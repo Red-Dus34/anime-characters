@@ -111,6 +111,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T07:30:06.269Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/tsaritsa-01.jpg": {
+      "filename": "tsaritsa-01.jpg",
+      "repoPath": "characters/member-04/tsaritsa-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/tsaritsa-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T14:08:46.484Z"
     }
   },
   "byFile": {
@@ -225,6 +239,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T07:30:06.269Z"
+    },
+    "tsaritsa-01.jpg": {
+      "filename": "tsaritsa-01.jpg",
+      "repoPath": "characters/member-04/tsaritsa-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/tsaritsa-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T14:08:46.484Z"
     }
   },
   "byCardId": {
@@ -244,6 +272,20 @@
     }
   },
   "log": [
+    {
+      "filename": "tsaritsa-01.jpg",
+      "repoPath": "characters/member-04/tsaritsa-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/tsaritsa-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T14:08:46.484Z"
+    },
     {
       "filename": "shoko-ierie-01.jpg",
       "repoPath": "characters/member-04/shoko-ierie-01.jpg",
