@@ -125,6 +125,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T14:08:46.484Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/1000182768.jpg": {
+      "filename": "1000182768.jpg",
+      "repoPath": "characters/member-04/1000182768.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/1000182768.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T14:10:38.152Z"
     }
   },
   "byFile": {
@@ -253,6 +267,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T14:08:46.484Z"
+    },
+    "1000182768.jpg": {
+      "filename": "1000182768.jpg",
+      "repoPath": "characters/member-04/1000182768.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/1000182768.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T14:10:38.152Z"
     }
   },
   "byCardId": {
@@ -272,6 +300,20 @@
     }
   },
   "log": [
+    {
+      "filename": "1000182768.jpg",
+      "repoPath": "characters/member-04/1000182768.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/1000182768.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T14:10:38.152Z"
+    },
     {
       "filename": "tsaritsa-01.jpg",
       "repoPath": "characters/member-04/tsaritsa-01.jpg",
