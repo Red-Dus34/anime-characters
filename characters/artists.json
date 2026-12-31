@@ -69,6 +69,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-30T22:28:37.472Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/konan-01.jpg": {
+      "filename": "konan-01.jpg",
+      "repoPath": "characters/member-04/konan-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/konan-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:26:10.981Z"
     }
   },
   "byFile": {
@@ -141,6 +155,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-30T22:28:37.472Z"
+    },
+    "konan-01.jpg": {
+      "filename": "konan-01.jpg",
+      "repoPath": "characters/member-04/konan-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/konan-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:26:10.981Z"
     }
   },
   "byCardId": {
@@ -160,6 +188,20 @@
     }
   },
   "log": [
+    {
+      "filename": "konan-01.jpg",
+      "repoPath": "characters/member-04/konan-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/konan-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2026-12-31T07:26:10.981Z"
+    },
     {
       "filename": "miyabi.jpg",
       "repoPath": "characters/member-06/miyabi.jpg",
