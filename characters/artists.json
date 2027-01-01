@@ -167,6 +167,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T08:27:06.999Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/sparxie-01.jpg": {
+      "filename": "sparxie-01.jpg",
+      "repoPath": "characters/member-04/sparxie-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/sparxie-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T12:50:15.551Z"
     }
   },
   "byFile": {
@@ -337,6 +351,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T08:27:06.999Z"
+    },
+    "sparxie-01.jpg": {
+      "filename": "sparxie-01.jpg",
+      "repoPath": "characters/member-04/sparxie-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/sparxie-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T12:50:15.551Z"
     }
   },
   "byCardId": {
@@ -356,6 +384,20 @@
     }
   },
   "log": [
+    {
+      "filename": "sparxie-01.jpg",
+      "repoPath": "characters/member-04/sparxie-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/sparxie-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T12:50:15.551Z"
+    },
     {
       "filename": "nahida-01.jpg",
       "repoPath": "characters/member-04/nahida-01.jpg",
