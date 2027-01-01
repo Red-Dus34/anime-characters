@@ -237,6 +237,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T14:40:39.322Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/miko-02.jpg": {
+      "filename": "miko-02.jpg",
+      "repoPath": "characters/member-06/miko-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/miko-02.jpg",
+      "folder": "member-06",
+      "tgId": "1207101203",
+      "tgUsername": "Say_gex_f",
+      "tgName": "Betsy",
+      "ghLogin": "Red-Dus34",
+      "credit": "@Say_gex_f · ID 1207101203",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T20:27:44.789Z"
     }
   },
   "byFile": {
@@ -477,6 +491,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T14:40:39.322Z"
+    },
+    "miko-02.jpg": {
+      "filename": "miko-02.jpg",
+      "repoPath": "characters/member-06/miko-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/miko-02.jpg",
+      "folder": "member-06",
+      "tgId": "1207101203",
+      "tgUsername": "Say_gex_f",
+      "tgName": "Betsy",
+      "ghLogin": "Red-Dus34",
+      "credit": "@Say_gex_f · ID 1207101203",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T20:27:44.789Z"
     }
   },
   "byCardId": {
@@ -496,6 +524,20 @@
     }
   },
   "log": [
+    {
+      "filename": "miko-02.jpg",
+      "repoPath": "characters/member-06/miko-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-06/miko-02.jpg",
+      "folder": "member-06",
+      "tgId": "1207101203",
+      "tgUsername": "Say_gex_f",
+      "tgName": "Betsy",
+      "ghLogin": "Red-Dus34",
+      "credit": "@Say_gex_f · ID 1207101203",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T20:27:44.789Z"
+    },
     {
       "filename": "shinobu-kocho-02.jpg",
       "repoPath": "characters/member-02/shinobu-kocho-02.jpg",
