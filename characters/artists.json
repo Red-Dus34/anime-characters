@@ -139,6 +139,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T14:10:38.152Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/mavuika-01.jpg": {
+      "filename": "mavuika-01.jpg",
+      "repoPath": "characters/member-04/mavuika-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/mavuika-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T08:24:47.114Z"
     }
   },
   "byFile": {
@@ -281,6 +295,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2026-12-31T14:10:38.152Z"
+    },
+    "mavuika-01.jpg": {
+      "filename": "mavuika-01.jpg",
+      "repoPath": "characters/member-04/mavuika-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/mavuika-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T08:24:47.114Z"
     }
   },
   "byCardId": {
@@ -300,6 +328,20 @@
     }
   },
   "log": [
+    {
+      "filename": "mavuika-01.jpg",
+      "repoPath": "characters/member-04/mavuika-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/mavuika-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T08:24:47.114Z"
+    },
     {
       "filename": "1000182768.jpg",
       "repoPath": "characters/member-04/1000182768.jpg",
