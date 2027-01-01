@@ -223,6 +223,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T13:13:28.958Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/shinobu-kocho-02.jpg": {
+      "filename": "shinobu-kocho-02.jpg",
+      "repoPath": "characters/member-02/shinobu-kocho-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/shinobu-kocho-02.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T14:40:39.322Z"
     }
   },
   "byFile": {
@@ -449,6 +463,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T13:13:28.958Z"
+    },
+    "shinobu-kocho-02.jpg": {
+      "filename": "shinobu-kocho-02.jpg",
+      "repoPath": "characters/member-02/shinobu-kocho-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/shinobu-kocho-02.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T14:40:39.322Z"
     }
   },
   "byCardId": {
@@ -468,6 +496,20 @@
     }
   },
   "log": [
+    {
+      "filename": "shinobu-kocho-02.jpg",
+      "repoPath": "characters/member-02/shinobu-kocho-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/shinobu-kocho-02.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T14:40:39.322Z"
+    },
     {
       "filename": "rikka-takanashi-01.jpg",
       "repoPath": "characters/member-02/rikka-takanashi-01.jpg",
