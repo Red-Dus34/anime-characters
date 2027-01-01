@@ -195,6 +195,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T12:51:19.038Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/ai-hoshino-01.jpg": {
+      "filename": "ai-hoshino-01.jpg",
+      "repoPath": "characters/member-02/ai-hoshino-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/ai-hoshino-01.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T13:09:52.813Z"
     }
   },
   "byFile": {
@@ -393,6 +407,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T12:51:19.038Z"
+    },
+    "ai-hoshino-01.jpg": {
+      "filename": "ai-hoshino-01.jpg",
+      "repoPath": "characters/member-02/ai-hoshino-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/ai-hoshino-01.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T13:09:52.813Z"
     }
   },
   "byCardId": {
@@ -412,6 +440,20 @@
     }
   },
   "log": [
+    {
+      "filename": "ai-hoshino-01.jpg",
+      "repoPath": "characters/member-02/ai-hoshino-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/ai-hoshino-01.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-01T13:09:52.813Z"
+    },
     {
       "filename": "sparkle-01.jpg",
       "repoPath": "characters/member-04/sparkle-01.jpg",
