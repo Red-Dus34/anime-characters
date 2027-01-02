@@ -279,6 +279,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T07:16:41.527Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/yuta-okkotsu-01.jpg": {
+      "filename": "yuta-okkotsu-01.jpg",
+      "repoPath": "characters/member-04/yuta-okkotsu-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/yuta-okkotsu-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T07:46:24.370Z"
     }
   },
   "byFile": {
@@ -561,6 +575,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T07:16:41.527Z"
+    },
+    "yuta-okkotsu-01.jpg": {
+      "filename": "yuta-okkotsu-01.jpg",
+      "repoPath": "characters/member-04/yuta-okkotsu-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/yuta-okkotsu-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T07:46:24.370Z"
     }
   },
   "byCardId": {
@@ -580,6 +608,20 @@
     }
   },
   "log": [
+    {
+      "filename": "yuta-okkotsu-01.jpg",
+      "repoPath": "characters/member-04/yuta-okkotsu-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/yuta-okkotsu-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T07:46:24.370Z"
+    },
     {
       "filename": "suguru-geto-01.jpg",
       "repoPath": "characters/member-02/suguru-geto-01.jpg",
