@@ -307,6 +307,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T07:48:08.302Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/kasumi-miwa-01.jpg": {
+      "filename": "kasumi-miwa-01.jpg",
+      "repoPath": "characters/member-04/kasumi-miwa-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/kasumi-miwa-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T07:49:16.600Z"
     }
   },
   "byFile": {
@@ -617,6 +631,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T07:48:08.302Z"
+    },
+    "kasumi-miwa-01.jpg": {
+      "filename": "kasumi-miwa-01.jpg",
+      "repoPath": "characters/member-04/kasumi-miwa-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/kasumi-miwa-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T07:49:16.600Z"
     }
   },
   "byCardId": {
@@ -636,6 +664,20 @@
     }
   },
   "log": [
+    {
+      "filename": "kasumi-miwa-01.jpg",
+      "repoPath": "characters/member-04/kasumi-miwa-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/kasumi-miwa-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T07:49:16.600Z"
+    },
     {
       "filename": "riko-amanai-01.jpg",
       "repoPath": "characters/member-04/riko-amanai-01.jpg",
