@@ -349,6 +349,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T10:38:19.659Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/ochaco-uraraka-01.jpg": {
+      "filename": "ochaco-uraraka-01.jpg",
+      "repoPath": "characters/member-04/ochaco-uraraka-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/ochaco-uraraka-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T10:40:40.191Z"
     }
   },
   "byFile": {
@@ -701,6 +715,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T10:38:19.659Z"
+    },
+    "ochaco-uraraka-01.jpg": {
+      "filename": "ochaco-uraraka-01.jpg",
+      "repoPath": "characters/member-04/ochaco-uraraka-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/ochaco-uraraka-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T10:40:40.191Z"
     }
   },
   "byCardId": {
@@ -720,6 +748,20 @@
     }
   },
   "log": [
+    {
+      "filename": "ochaco-uraraka-01.jpg",
+      "repoPath": "characters/member-04/ochaco-uraraka-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-04/ochaco-uraraka-01.jpg",
+      "folder": "member-04",
+      "tgId": "2068608247",
+      "tgUsername": "OrewaYash",
+      "tgName": "Eminent",
+      "ghLogin": "Red-Dus34",
+      "credit": "@OrewaYash · ID 2068608247",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T10:40:40.191Z"
+    },
     {
       "filename": "mei-terumi-01.jpg",
       "repoPath": "characters/member-04/mei-terumi-01.jpg",
