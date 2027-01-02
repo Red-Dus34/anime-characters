@@ -321,6 +321,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T07:49:16.600Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/suguru-geto-02.jpg": {
+      "filename": "suguru-geto-02.jpg",
+      "repoPath": "characters/member-02/suguru-geto-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/suguru-geto-02.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "Ꮶᴀᴋꫝꜱʜɪ Ꮋᴀᴛꫝᴋᴇ",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T09:34:14.634Z"
     }
   },
   "byFile": {
@@ -645,6 +659,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-02T07:49:16.600Z"
+    },
+    "suguru-geto-02.jpg": {
+      "filename": "suguru-geto-02.jpg",
+      "repoPath": "characters/member-02/suguru-geto-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/suguru-geto-02.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "Ꮶᴀᴋꫝꜱʜɪ Ꮋᴀᴛꫝᴋᴇ",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T09:34:14.634Z"
     }
   },
   "byCardId": {
@@ -664,6 +692,20 @@
     }
   },
   "log": [
+    {
+      "filename": "suguru-geto-02.jpg",
+      "repoPath": "characters/member-02/suguru-geto-02.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/suguru-geto-02.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "Ꮶᴀᴋꫝꜱʜɪ Ꮋᴀᴛꫝᴋᴇ",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T09:34:14.634Z"
+    },
     {
       "filename": "kasumi-miwa-01.jpg",
       "repoPath": "characters/member-04/kasumi-miwa-01.jpg",
