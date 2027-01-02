@@ -251,6 +251,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T20:32:18.695Z"
+    },
+    "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/rin-nohara-01.jpg": {
+      "filename": "rin-nohara-01.jpg",
+      "repoPath": "characters/member-02/rin-nohara-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/rin-nohara-01.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T03:18:16.009Z"
     }
   },
   "byFile": {
@@ -505,6 +519,20 @@
       "cardId": "",
       "cardName": "",
       "uploadedAt": "2027-01-01T20:32:18.695Z"
+    },
+    "rin-nohara-01.jpg": {
+      "filename": "rin-nohara-01.jpg",
+      "repoPath": "characters/member-02/rin-nohara-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/rin-nohara-01.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T03:18:16.009Z"
     }
   },
   "byCardId": {
@@ -524,6 +552,20 @@
     }
   },
   "log": [
+    {
+      "filename": "rin-nohara-01.jpg",
+      "repoPath": "characters/member-02/rin-nohara-01.jpg",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/Red-Dus34/anime-characters@main/characters/member-02/rin-nohara-01.jpg",
+      "folder": "member-02",
+      "tgId": "8985958053",
+      "tgUsername": "tomo_rage",
+      "tgName": "⁪⁬˚✿˖° 𝓚 𝓚 °˖✿˚",
+      "ghLogin": "Red-Dus34",
+      "credit": "@tomo_rage · ID 8985958053",
+      "cardId": "",
+      "cardName": "",
+      "uploadedAt": "2027-01-02T03:18:16.009Z"
+    },
     {
       "filename": "miko-02.jpg",
       "repoPath": "characters/member-06/miko-02.jpg",
